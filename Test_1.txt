@@ -1,0 +1,334 @@
+Test 1: (till exception handling)  DATE :: 12-01-2026
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Project ::
+1) What's your project how it work write in detail ?
+-->overview :-  my project name is IES(Integrated Eligibility System) which is one of the government portal where government has annaousned some skim for people welfare , and citizen can apply for this skim through this portal via caseworker.
+
+project working step by step
+1)government annoused some plan and add to their portal. government add some condition for like who is eligible for this plan or who not. for example income must be less than 10k . and this adding a plan to the portal is done by admin.
+
+2)admin select some people who take citizen data and submit to the portal , which is khnown as caseworker. for example it is like a setu in india.
+
+3) if any citizen want to apply to any skim first is goes to caseworker where caseworker has generate their id and add detail like income , age etc
+
+4)after entering a detail the portal automatically check their details and gives an output wheather the citizen is eligible for plans or not.
+
+5) if eligible then it git will get benefit amount as per schedule .
+------------------------------------------------------------------------------------------------------------------------------------
+    
+2) what functionality  you implemented ?
+-->
+i implemented the functionality of Acc creation of citizen , eligibility checking for particular plan .
+for this Acc creation functionality i use the spring mail ,sql database to store info for that i use Jpa repository .
+  
+Basics:
+*******
+
+1) how source code change to machine code in java? which java software/tools take part in this process
+--> in java the compiler covert  source code to byte code and interpreter which is an part of jvm convert byte code machine understandable code.
+
+2) How JIT  compiler works?
+--> jit stand java in time which store an output of repeptable lines in code so that when this lines of code come it can directly give an output and skip the lines.
+
+3) compiler vs interpreter
+--> compiler execute code at one time and it also generate a file where interpreture exectute a code line by line and doest not create any file . 
+
+
+4) Rules to write identifiers
+ --> identifiers  can contain A to Z , 0 to 9 , $ and @ symbol only.
+ --> It has no length limit.
+ --> It does not contain white space 
+ --> name always start with letter
+
+5) write about primitive types
+--> primitive types is a way to represent the data in which form.
+--> primitive type stores an same type of data as they defined.
+--> there are 6 type 
+ i) Integer pri... = 1 , 125 , 45
+ ii) floting    = 1.01 , 1520.2
+ ii) character = 'a', 'B'
+ Vi) Boolean  = true , false 
+ V)  object  = null
+ Vi) String = "abc"  
+
+
+6) What are asci values? what's there use ? what's the ASCII value of 'a' ,'0'?
+--> asci values is way to represent character in the form of Integer.
+--> every character has their own integer value .
+--> 'a' => 97
+--> '0' ==> 48
+
+
+7) what are implicit & explicit type conversion? give two example of each?
+--> when we want to store small range preemptive into big range preemptive number then its is done by system implicitly then it is know as implicit conversion .
+  example :-  byte a = 20;
+              int b = a;
+
+--> when we want to store big range preemptive into small range preemptive number then its is done by programmer explicitly then it is know as explicit conversion .
+  example :- int a = 129;
+             byte b = (int) a;
+
+
+8) a) byte + Boolean = ?? --> error
+   b) char + double =  ?? --> error
+
+
+9) what is java library what's there use?
+--> java library is the collection of method and classes.
+    there are two of library //user defined and predefined  library. 
+    use :- like in predefined library the method are predefined so user does not want to rewrite again and again we can use this by using just file name .method name .
+
+10) what are the rules  to declare source file ?
+--> i) source file can contain any number of classes but there is only one public class that has an same name as a file name .
+    ii) if sorce file does not have an public class then the class which contain main method considered as main class and its not required that the class name is match to file name;
+
+
+11) how to replace below code in one line
+
+if(condition){
+	stmt1;
+   }
+else{
+	stmt2
+}
+
+--> condition?stmt1:stmt2;
+
+12) write one example of switch statement
+--> check the person is eligible for driving lenience or not.
+   int age = 20;
+   switch(age){
+   age<18:
+   sout("NOT ELI");
+   break;
+
+   age>= 18:
+   sout("ELIGIBLE");
+   break;
+   
+   default:
+   sout("not eli");
+   }
+
+13) diff between while && do-while
+--> the main diff between while and do-while is do-while can run 1 time always and check condition at last.
+
+14) write one example for break LABEL
+
+
+OOPS
+****
+
+15) write about memory management in Java 
+16) what is dynamic memory allocation?
+--> the allocation of memory done at runtime with the use of "new" keyword is know as DMA.
+
+17) what is garbage collector ? how it works? write one example to show garbage in java code?
+--> garbage collector is one type functionality  in java that collect the unused object from memory during the free time of cpu.it has lowest priority 1;
+--> user also call it by writing System.gc();
+example :- 
+     class A{
+      }
+      PSVM(){
+        A ob1 = new A();
+	A ob2 = new A();
+	A ob3 = new A();
+        ob1 = null; // ob1 is unused obj
+        ob2 = ob3;  // ob3 is unused obj
+       }
+}
+
+
+18) while performing method overloading, return type should be same or not ?
+--> it can be an diff also .
+
+19) same parameters but diff return type ,it is allowed in method overloading?
+--> no its not allowed bcoz if they have same parameter then it an ambiguity to call.
+
+20) what's the diff between this() and this ? write example of each
+--> this() --> this() is used to called an default or parameterized contracture in class.
+--> while .this is used to call a member function or instance variable of class.
+
+example :- 
+class A {
+   int a = 10;
+   show(){
+   int a = 20;
+   sout(a); --> 20
+   sout(this.a) --> 10;
+   print();
+   }
+   print(){
+   sout("print method");
+  }
+
+   psvm(){
+   A ob1 = new A();
+   }
+}
+
+21) what's the diff between super() and super ? write example of each
+--> super() is used we want call parent class constructor its also implicitly present in derived class constructure.
+--> while .super is used to called parent class method or variable.
+
+class A{
+    A(){ sout("A class consutructor"); };
+    int a = 10;
+  }
+class B extend A{
+   super();  ---> it will presnt implicitly
+   sout(super.a); ----> 10;
+}
+psvm{
+   B ob1 = new B();
+}
+
+
+22) what is the use of constructor.
+--> constructor is used to initialize the instance variable or to performed any prior work like printing some line after creating an object.
+
+23) can we overload constructor?
+--> yes , we can overload constructor.
+    example :- 
+class A{
+    A(){
+    sout("hi");
+
+    A(int a, int b){sout("Hellow") };
+}
+    psvm(){
+    A ob1 = new A();
+    A ob2 = new A(10 , 20);
+}
+
+24) java support multiple inheritance, give reason on your answer?
+--> yes by using interface in java we can achive an multiple inherticae at run time it cheack which class method we want to call then that class method is called
+
+25) write about final keyword? what's its use?
+--> final keyword is used to make any variable or method final .that means we can not make any change or update content in this ;
+--> the example is like when we want to make any value that is contant for all the program then we use it . iike an value of pi = 3.21;
+
+
+26) outer class can  be static, private, protected ?explain your answer
+--> so outer class can not be member of any any class.
+ 
+27) what id default access modifier in interface?
+--> in is an public 
+
+28) What is has-a relationship? write example for association, composition and   aggregation?
+--> accessing an one class from the another the class is khow as n has rekationship;
+ 1) Association simply means two classes are indenpently present.
+ 2) compostion is referd as tight coupled classes
+for example : - 
+class A(){
+   show(){ sout("HI A"); };
+}
+class B{
+    A();
+}
+B ob1 = new B();
+in above example if b class does not created then A also not created.
+for example car has a engine.
+ 
+3) Aggrigate means lossly copled .
+for example school has a liberery.
+
+
+29) class  A - > private void m1();
+    class B extends A -> private void m1();
+
+	is it overriding, any error occur? explain your answer?
+
+--> yes its overriding but it is not valid bcoz method have as an scope to their classes only.
+
+30) Give example of method hiding ?
+--> 
+31) write example of down casting.
+--> class A{
+ 	show(){
+        sout("A hi");
+	}
+   class B{
+      show(){
+      sout("B HI");
+    }
+psvm{
+    A ob1 = new B(); // upcasting
+    B ob2 = (B)ob1; downcasting
+}
+
+32) what is abstract class ?when class became abstract ?what's the use f abstract class?
+--> abstract is an class that contain concreate method and abstract method which has no body ;
+--> when the class contain method the has no body and declared with abstract keyword then it is said to be abstract class;
+--> when we want to that if anyone has extending this class will write all the logic present in that class.
+like if we create calculator abstract class and in that all the function like addition , subtraction etc should be present so we use it.
+
+33) class is abstract but there is no abstract method ,can we instantiate that class?
+--> no , bcoz meaning of abstract is to provide base for an drived classes.
+
+34) can abstract method be final,static,private, exlain why ?
+--> no abstract method can not be . bcoz it we make it private there is cope limited to class only drived class does not use it .
+--> in derived class we write an method body so we make changes in that method so if it is final then it is not possible.
+--> static ??
+
+35) what are access modifer for variable in interface?  why they are presen there?
+--> its a final  ,  
+36) suppos we have A class which is implementinng  B interface, now we dont want to implement all mnethods of interface,how we can cofigure?
+--> so the solution is just deaclare an method an dont write there body like show(){};
+
+37) what is encapsulation,whats the need/practicle use of it  ,write one example?
+--> encapsulation means binding data with varibales . the need of encapsulation is to stop user to access direct an instance varible or add  valid condtion before updating tha value;
+example '->
+class A{
+	int age = 0;
+         public void setAge(int x){
+		if(age > 0)age = x; // negative age not allowd
+         }
+    }
+38) write four types of inner class with there eample ?
+
+39) .class file is created for inner class?
+--> yes ,if there is n number of inner class presemt then also .class files are created
+
+40) when to use string ,when to use strinBuilder
+--> when we does not want to edit or make some changes on string then we use string booz delete , inster a chacter is not possible in String bcoz String in immutable so we can stringBuilder bcoz it is immutable;
+41)
+  	A) -> String s1 = "warud";
+	B) -> String s2 = new String ("warud");
+	
+	q1)  whats the diff in obj creation in above two example ?
+	q2) s1 == s2 ? ==> it cheack the hashcode not an content so it is a false
+	q) s1.equals(s2) ==> this cheak contant and in string contant poll both are same so it is true
+
+42) whats the output we get by object class toString() method?
+--> 
+43) what is dynamic method dispatch?
+--> dynamic method dispatch is also khow as runtime polymorphisum , the method are called at runtime is khown as method overriding .
+
+class A{
+ 	show(){
+        sout("A hi");
+ 	}
+   class B{
+      show(){
+      sout("B HI");
+    }
+psvm{
+    A ob1 = new B(); // it decide at runtime what class shown mthod has to call
+}
+   
+
+44) wite example of auto boxing and auto unboxing ?
+--> every premitive data type has its own class like int has an Integer .
+
+autoboxing means converting premitve data type into its class is khown as.
+ex = int a = 5;
+   Integer a = (Integer)a;
+
+autounboxing means converting data from class  data type into its premimtive is khown as.
+
+for ex 
+Integer a = 100;
+int b = a;
+
